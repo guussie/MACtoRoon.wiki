@@ -22,10 +22,10 @@ Open Terminal and write:
 
    `sudo nano dietpi.txt`
 
-Change the setting for "ENABLE ETHERNET" to 0.
-Change the setting for "ENABLE WIFI" to 1.
+Change the setting to "AUTO_SETUP_NET_ETHERNET_ENABLED=0"
+Change the setting to "AUTO_SETUP_NET_WIFI_ENABLED=1"
 
-Change the setting for the WiFi country to the country where you are located.
+Change the setting for "AUTO_SETUP_NET_WIFI_COUNTRY_CODE=GB" to the country where you are located.
 
 Close the file: ctrl-X, Y.
 
