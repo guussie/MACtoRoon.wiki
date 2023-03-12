@@ -129,8 +129,8 @@ Now we need to setup Roon. Open Roon on any device, click the "Menu" and select 
 
 You should now see the "Roon Extension Manager".
 
+Select `Settings`. Install the Entrypoint Gateway, then install the Audio Entrypoint.
 
+In case you are running an instance of Roon Entrypoints on another Raspberry Pi and you have installed the Entrypoint Gateway there, you don't need to set it up again. Just install the Audio Entrypoint. Check the Roon Entrypoints Installation Guide in case you get lost. 
 
-Make sure that the Audio Entrypoint and Entrypoint Gateway are installed via the Extension Manager, as described in the Installation Guide
-Open the Audio Entrypoint Settings and select the second "Loopback Loopback PCM" device in the "Sound Card" dropdown
-After selection the "Sound Card" should have (hw:0,1) in its name, after which you can select "Save"
+Open the Audio Entrypoint Settings and select the second "Loopback Loopback PCM" device in the "Sound Card" dropdown. After selection the "Sound Card" should have (hw:0,1) in its name, after which you can select "Save"
