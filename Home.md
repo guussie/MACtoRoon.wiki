@@ -10,4 +10,10 @@ These setup instructions can also be found in other places, but while following 
 
 The main software used that makes all this possible is Roon Entrypoints (which includes Roon Extension Manager) that can be found here: [Roon Entrypoints](https://github.com/TheAppgineer/roon-entrypoints), and Shairport-sync that can be found here: [Shairport-sync](https://github.com/mikebrady/shairport-sync).
 
+Download the appropriate image for your version of Raspberry Pi from [DietPi](www.dietpi.com). Use the 32-bit version.
+
+Transfer the image to a Micro SD card using Balena Etcher. Once the transfer is done, remove the card from your computer and then reintroduce it.
+
+Open Terminal and write:
+
 
