@@ -23,9 +23,12 @@ Open Terminal and write:
    `sudo nano dietpi.txt`
 
 Change the setting to "AUTO_SETUP_NET_ETHERNET_ENABLED=0"
+
 Change the setting to "AUTO_SETUP_NET_WIFI_ENABLED=1"
 
 Change the setting for "AUTO_SETUP_NET_WIFI_COUNTRY_CODE=GB" to the country where you are located.
+
+Also change the time zone appropriately.
 
 Close the file: ctrl-X, Y.
 
@@ -42,4 +45,32 @@ Close the file: ctrl-X, Y.
 Open Finder and eject the "NO NAME" drive.
 
 Put the Micro SD card in the RPI and start it up.
+
+You need two find the IP address of your RPi. I will not cover that process here. Once you know the IP address, log into the RPI:
+
+   `ssh root@xxx.xxx.xxx.xxx`
+
+Password is "dietpi".
+
+Follow all instructions and wait for the setup to finish. You will be asked to change the default passwords, and it is a good idea to do this.
+
+Now load the software and start with Shairport-sync:
+
+   `dietpi-software`
+
+Choose "Browse software", locate "Shairport-sync" and press the space bar.
+
+Confirm. In the menu, move to "Install" and let the software install.
+
+When done type again:
+
+   `dietpi-software`
+
+This time, locate "Roon Extension Manager" and confirm by tapping the space bar. Do the same for "Docker Compose".
+
+Confirm. In the menu, move to "Install" and let the software install.
+
+Once the software is installed, reboot the RPi.
+
+   `reboot`
 
