@@ -60,11 +60,17 @@ Password is "dietpi".
 
 Follow all instructions and wait for the setup to finish. You will be asked to change the default passwords, and it is a good idea to do this.
 
-Now load the software and start with Shairport-sync:
+First you need to configure the RPi:
 
-   `dietpi-software`
+   `dietpi-config`
 
-Choose "Browse software", locate "Shairport-sync" and press the space bar.
+Select `2. Audio Options`.
+
+Press "Enter" to enable ALSA sound.
+
+Don't choose a Soundcard at this stage. Select "Back", then select `6. Security Options`. Choose and appropriate "Hostname" for your device. This name will also be the the device that you need to send AirPlay sound to. Select "Exit".
+
+Now select "Browse Software", locate "Shairport-sync" and press the space bar.
 
 Confirm. In the menu, move to "Install" and let the software install.
 
