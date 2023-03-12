@@ -72,7 +72,7 @@ Don't choose a Soundcard at this stage. Select "Back", then select `6. Security 
 
 Now select "Browse Software", locate "Shairport-sync" and press the space bar.
 
-Confirm. In the menu, move to "Install" and let the software install.
+Confirm. In the menu, move to "Install" and let the software install. You will have to choose of you want the new AirPlay 2 or the legacy AirPlay.
 
 When done type again:
 
@@ -103,7 +103,9 @@ Login to the RPI again:
 
    `dietpi-config`
 
-Select the "Audio Options" → "Sound card" and select "Loopback Loopback PCM [hw:0,0]" near the bottom of the list.
+Select the "2. Audio Options" → "Sound card" and select "Loopback Loopback PCM [hw:0,0]" near the bottom of the list.
+
+<img width="842" alt="image" src="https://user-images.githubusercontent.com/2110909/224558907-003d9974-8955-4d7d-8e14-7d66c0c62867.png">
 
 Exit dietpi-config by selecting `Back` `Exit` `Ok`.
 
@@ -133,4 +135,25 @@ Select `Settings`. Install the Entrypoint Gateway, then install the Audio Entryp
 
 In case you are running an instance of Roon Entrypoints on another Raspberry Pi and you have installed the Entrypoint Gateway there, you don't need to set it up again. Just install the Audio Entrypoint. Check the Roon Entrypoints Installation Guide in case you get lost. 
 
-Open the Audio Entrypoint Settings and select the second "Loopback Loopback PCM" device in the "Sound Card" dropdown. After selection the "Sound Card" should have (hw:0,1) in its name, after which you can select "Save"
+Open the Audio Entrypoint Settings and select the second "Loopback Loopback PCM" device in the "Sound Card" dropdown. After selection the "Sound Card" should have (hw:0,1) in its name.
+
+**Important:** also select the "Format" as 44.1kHz, 24 bit. Failing to do this will result in errors and no sound.
+
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/2110909/224559140-483c428b-43e9-4b3b-8e8c-94efb9a050b3.png">
+
+In case you have another instance of Roon Extension Manager running with Entrypoint Gateway activated, the need to enter the IP address of the Gateway in this dialog box. If this is the only instance of Roon Entrypoints, you can leave the default settings.
+ 
+Now you can select "Save".
+
+The last thing you need to do is to create a Radio Station through which the AirPlay audio stream will be played. The process is explained in the Roon Entrypoints Installation Guide, but here it is again:
+
+Open Roon on any device. Select "Settings", then "Extensions", locate the "Roon Entrypoint" and click "Settings". Locate the Station URL and copy it to the clipboard. Click "Cancel".
+
+Select "My Live Radio" in "My Library" and click on "Add station". Now click "Add station URL". Now paste the URL that you copied from the Roon Entrypoint Dialog and click "Save". In case you get an error, you may have to activate the Roon Entrypoint or actually play a stream to the AirPlay device that you created earlier.
+
+On any Apple device you can now direct the sound output to the AirPlay device that you have just created. Make sure that you set the volume to maximum, otherwise you may not hear anything playing through Roon. Do the volume control on the Roon Player.
+
+
+
+
+
