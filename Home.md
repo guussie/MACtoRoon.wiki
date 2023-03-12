@@ -16,4 +16,22 @@ Transfer the image to a Micro SD card using Balena Etcher. Once the transfer is 
 
 Open Terminal and write:
 
+   cd /Volumes
+   cd "NO NAME"
+   sudo nano dietpi.txt
+
+Change the setting for "ENABLE ETHERNET" to 0.
+Change the setting for "ENABLE WIFI" to 1.
+
+Change the setting for the WiFi country to the country where you are located.
+
+Close the file: ctrl-X, Y.
+
+   sudo nano dietpi-wifi.txt
+
+Enter the name of your SSID in the appropriate place.
+
+Enter your passcode in the appropriate place.
+
+Close the file: ctrl-X, Y.
 
