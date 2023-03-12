@@ -16,8 +16,8 @@ Transfer the image to a Micro SD card using Balena Etcher. Once the transfer is 
 
 Open Terminal and write:
 
-   `cd /Volumes`
-   `cd "NO NAME"`
+   `cd /Volumes
+   cd "NO NAME"`
    `sudo nano dietpi.txt`
 
 Change the setting for "ENABLE ETHERNET" to 0.
