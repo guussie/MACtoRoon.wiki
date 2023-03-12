@@ -1,14 +1,14 @@
-Welcome to the MACtoRoon wiki!
+# Welcome to the MACtoRoon wiki!
 
 This Wiki explains one way to send an audio stream from an Apple device (macOS, iOS, iPadOS) to ROON.
 
 We will be using the Roon Entrypoints extension.
 
-I a related [post](https://github.com/guussie/TurntableToROON/wiki)post we will describe in detail how to create an Entrypoint and specifically an Entrypoint for connecting a turntable to Roon, so that the output of the turntable can be played on any Roon device in the home.
+In a related [post](https://github.com/guussie/TurntableToROON/wiki) we will describe in detail how to create an Entrypoint and specifically an Entrypoint for connecting a turntable to Roon, so that the output of the turntable can be played on any Roon device in the home.
 
 These setup instructions can also be found in other places, but while following those instructions I have encountered problems for which no solutions were provided. You will find these problems plus the relevant solutions and hints in this Wiki.
 
-The main software used that makes all this possible is Roon Entrypoints (which includes Roon Extension Manager) that can be found here: [Roon Entrypoints](https://github.com/TheAppgineer/roon-entrypoints), and Shairport-sync that can be found here: [Shairport-sync](https://github.com/mikebrady/shairport-sync).
+The main software used that makes all this possible is Roon Entrypoints (which includes Roon Extension Manager) that can be found [here](https://github.com/TheAppgineer/roon-entrypoints), and Shairport-sync that can be found [here](https://github.com/mikebrady/shairport-sync).
 
 Download the appropriate image for your version of Raspberry Pi from [DietPi](www.dietpi.com). Use the 32-bit version.
 
@@ -72,7 +72,7 @@ Don't choose a Soundcard at this stage. Select "Back", then select `6. Security 
 
 Now select "Browse Software", locate "Shairport-sync" and press the space bar.
 
-Confirm. In the menu, move to "Install" and let the software install. You will have to choose of you want the new AirPlay 2 or the legacy AirPlay.
+Confirm. In the menu, move to "Install" and let the software install. You will have to choose if you want the new AirPlay 2 or the legacy AirPlay.
 
 When done type again:
 
@@ -151,7 +151,9 @@ Open Roon on any device. Select "Settings", then "Extensions", locate the "Roon 
 
 Select "My Live Radio" in "My Library" and click on "Add station". Now click "Add station URL". Now paste the URL that you copied from the Roon Entrypoint Dialog and click "Save". In case you get an error, you may have to activate the Roon Entrypoint or actually play a stream to the AirPlay device that you created earlier.
 
-On any Apple device you can now direct the sound output to the AirPlay device that you have just created. Make sure that you set the volume to maximum, otherwise you may not hear anything playing through Roon. Do the volume control on the Roon Player.
+**Note that you need to create a separate Radio station for each Entrypoint you create.**
+
+On any Apple device you can now direct the sound output to the AirPlay device that you have just created. Make sure that you set the volume to maximum, otherwise you may not hear anything playing through Roon. For volume control use the Roon Player volume control.
 
 
 
