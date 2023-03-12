@@ -28,17 +28,23 @@ Change the setting to "AUTO_SETUP_NET_WIFI_ENABLED=1"
 
 Change the setting for "AUTO_SETUP_NET_WIFI_COUNTRY_CODE=GB" to the country where you are located.
 
+Change the setting for "AUTO_SETUP_HEADLESS=1" (for headless setup).
+
 Also change the time zone appropriately.
 
-Close the file: ctrl-X, Y.
+Close the file: ctrl-X, Y, Enter.
 
    `sudo nano dietpi-wifi.txt`
 
 Enter the name of your SSID in the appropriate place.
 
-Enter your passcode in the appropriate place.
+   `aWIFI_SSID[0]='MYSSID'`
 
-Close the file: ctrl-X, Y.
+and the passcode:
+
+   `aWIFI_KEY[0]='MYPASSCODE'`
+
+Close the file: ctrl-X, Y, Enter.
 
    `exit`
 
@@ -73,4 +79,5 @@ Confirm. In the menu, move to "Install" and let the software install.
 Once the software is installed, reboot the RPi.
 
    `reboot`
+
 
