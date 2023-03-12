@@ -16,8 +16,10 @@ Transfer the image to a Micro SD card using Balena Etcher. Once the transfer is 
 
 Open Terminal and write:
 
-   `cd /Volumes
-   cd "NO NAME"`
+   `cd /Volumes`
+
+   `cd "NO NAME"`
+
    `sudo nano dietpi.txt`
 
 Change the setting for "ENABLE ETHERNET" to 0.
@@ -34,4 +36,10 @@ Enter the name of your SSID in the appropriate place.
 Enter your passcode in the appropriate place.
 
 Close the file: ctrl-X, Y.
+
+   `exit`
+
+Open Finder and eject the "NO NAME" drive.
+
+Put the Micro SD card in the RPI and start it up.
 
