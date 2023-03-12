@@ -80,4 +80,25 @@ Once the software is installed, reboot the RPi.
 
    `reboot`
 
+In the following steps we follow the instructions from [The Appgineer](https://github.com/TheAppgineer/roon-entrypoints/wiki/Spotify-Connect-via-Audio-Entrypoint)
+
+Login to the RPI again and don't forget that you just changed the password:
+
+   `ssh root@xxx.xxx.xxx.xxx`
+
+Now install the loopback functionality:
+
+   `echo snd-aloop >> /etc/modules`
+   `reboot`
+
+Login to the RPI again:
+
+   `ssh root@xxx.xxx.xxx.xxx`
+
+   `dietpi-config`
+
+Select the "Audio Options" → "Sound card" and select "Loopback Loopback PCM [hw:0,0]" near the bottom of the list.
+
+Exit dietpi-config by selecting `Back` `Exit` `Ok`.
+
 
