@@ -101,4 +101,30 @@ Select the "Audio Options" → "Sound card" and select "Loopback Loopback PCM [h
 
 Exit dietpi-config by selecting `Back` `Exit` `Ok`.
 
+Now we need to instruct Shairport-sync that the applications needs to send the sound stream to the loopback device:
 
+   `nano /usr/local/etc/shairport-sync.conf`
+
+Locate the line that starts with `//     output_device = "default";`
+
+Create a new line underneath with the following text:
+
+   `output_device = "hw,0,0"`
+
+This will direct the sound output to the loopback device.
+
+Close the file (ctrl-X, Y, Enter).
+
+Restart Shairport-sync:
+
+   `systemctl restart shairport-sync'
+
+Now we need to setup Roon. Open Roon on any device, click the "Menu" and select "Extensions".
+
+You should now see the "Roon Extension Manager".
+
+
+
+Make sure that the Audio Entrypoint and Entrypoint Gateway are installed via the Extension Manager, as described in the Installation Guide
+Open the Audio Entrypoint Settings and select the second "Loopback Loopback PCM" device in the "Sound Card" dropdown
+After selection the "Sound Card" should have (hw:0,1) in its name, after which you can select "Save"
