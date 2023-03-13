@@ -86,7 +86,7 @@ Once the software is installed, reboot the RPi.
 
    `reboot`
 
-In the following steps we follow the instructions from [The Appgineer](https://github.com/TheAppgineer/roon-entrypoints/wiki/Spotify-Connect-via-Audio-Entrypoint)
+In the following steps we follow the [instructions](https://github.com/TheAppgineer/roon-entrypoints/wiki/Raspberry-Pi-Installation-Guide#step-8-install-the-bt-entrypoint-extension) from [The Appgineer](https://github.com/TheAppgineer/roon-entrypoints/wiki/Spotify-Connect-via-Audio-Entrypoint)
 
 Login to the RPI again and don't forget that you just changed the password:
 
