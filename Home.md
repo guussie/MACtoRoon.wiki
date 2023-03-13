@@ -155,6 +155,15 @@ Select "My Live Radio" in "My Library" and click on "Add station". Now click "Ad
 
 On any Apple device you can now direct the sound output to the AirPlay device that you have just created. Make sure that you set the volume to maximum, otherwise you may not hear anything playing through Roon. For volume control use the Roon Player volume control.
 
+It is important to start the different parts of this solution in the right order:
+
+1. Start the application that produces the sound stream on your Apple device
+2. Send the stream to the Airplay device on your Raspberry Pi
+3. Make sure the Entrypoint is "Active"
+4. Start playing the radio station that is associated with that Entrypoint
+
+When the stream stops playing, the radio station is disconnected and you will have to restart it after you start a new stream or restart the old stream. Automating this process will be another project. Perhaps this could be done with MQQT.
+
 
 
 
