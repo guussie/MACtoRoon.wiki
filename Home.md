@@ -114,7 +114,9 @@ Now we need to instruct Shairport-sync that the applications needs to send the s
 
    `nano /usr/local/etc/shairport-sync.conf`
 
-Locate the line that starts with `//     output_device = "default";`
+Locate the line that starts with
+
+   `//     output_device = "default";`
 
 Create a new line underneath with the following text:
 
