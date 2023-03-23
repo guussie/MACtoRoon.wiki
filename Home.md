@@ -95,6 +95,7 @@ Login to the RPI again and don't forget that you just changed the password:
 Now install the loopback functionality:
 
    `echo snd-aloop >> /etc/modules`
+
    `reboot`
 
 Login to the RPI again:
