@@ -118,7 +118,7 @@ Locate the line that starts with `//     output_device = "default";`
 
 Create a new line underneath with the following text:
 
-   `output_device = "hw,0,0"`
+   `output_device = "hw:0,0";`
 
 This will direct the sound output to the loopback device.
 
