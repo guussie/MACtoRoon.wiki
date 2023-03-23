@@ -126,7 +126,7 @@ Close the file (ctrl-X, Y, Enter).
 
 Restart Shairport-sync:
 
-   `systemctl restart shairport-sync'
+   `systemctl restart shairport-sync`
 
 Now we need to setup Roon. Open Roon on any device, click the "Menu" and select "Extensions".
 
