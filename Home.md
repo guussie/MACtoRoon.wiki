@@ -68,7 +68,7 @@ Select `2. Audio Options`.
 
 Press "Enter" to enable ALSA sound.
 
-Don't choose a Soundcard at this stage. Select "Back", then select `6. Security Options`. Choose and appropriate "Hostname" for your device. This name will also be the the device that you need to send AirPlay sound to. Select "Exit".
+Don't choose a Soundcard at this stage. Select "Back", then select `6. Security Options`. Choose an appropriate "Hostname" for your device. This name will also be the the device that you need to send AirPlay sound to. Select "Exit".
 
 Now select "Browse Software", locate "Shairport-sync" and press the space bar.
 
